@@ -37,12 +37,14 @@
     "https://www.bankier.pl/wiadomosc/7-powodow-dla-ktorych-nie-warto-kupowac-bitcoina-I-dlaczego-mimo-to-go-kupie-9234969.html",
     "https://www.bankier.pl/wiadomosc/Bitcoinowy-gigant-wypada-z-kluczowych-indeksow-Akcje-Strategy-pod-presja-9235989.html",
     "https://www.bankier.pl/wiadomosc/Trump-Media-pod-sciana-Zastawia-bitcoiny-by-splacic-dlugi-9237935.html",
-    "https://www.bankier.pl/wiadomosc/Prognozy-XTB-ropa-w-dol-zloto-w-gore-Co-z-akcjami-i-ktore-spolki-sa-warte-uwagi-9238847.html"
+    "https://www.bankier.pl/wiadomosc/Prognozy-XTB-ropa-w-dol-zloto-w-gore-Co-z-akcjami-i-ktore-spolki-sa-warte-uwagi-9238847.html",
+    "https://www.bankier.pl/wiadomosc/kupilem-pierwszego-bitcoina-tak-skasowala-mnie-gielda-za-wygode-jednego-klikniecia-9239178.html",
+    "https://www.bankier.pl/wiadomosc/bitcoin-runal-na-tegoroczne-dno-ostrzezenie-wywiadu-usa-wystraszylo-inwestorow-9239316.html"
   ],
   "price_alert": {
-    "direction": null,
-    "last_change_pct": -1.659649869224188,
-    "last_price": 59863,
-    "updated_at": "2026-12-02T13:32:05.225607Z"
+    "direction": "down",
+    "last_change_pct": -8.906538756556955,
+    "last_price": 54391,
+    "updated_at": "2026-12-03T16:16:18.620071Z"
   }
 }
