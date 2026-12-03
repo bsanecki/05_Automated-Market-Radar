@@ -1,17 +1,5 @@
 {
   "seen_ids": [
-    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/komentarz-gieldowy-trump-i-xi-probuja-zarzadzac-konfliktem-ktorego-nie-moga-zakonczyc",
-    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/tlo-gieldowe-zmienia-sie-na-bardziej-ostrozne",
-    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/podsumowanie-dnia-rolowania-na-natgas-i-oil-opieraja-sie-zamieszaniom-wokol-iranu",
-    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/poranna-odprawa-ropa-cofa-sie-po-wiesciach-o-rozmowach-na-linii-waszyngton-teheran-25-09-2026",
-    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/komentarz-walutowy-dolar-oddaje-czesc-zysku-po-szczycie-trump-xi-a-zloty-lapie-oddech-przed-koncem-kwartalu",
-    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/akamai-wchodzi-do-pierwszej-ligi-i-zawiera-umowe-z-anthropic-akcje-skacza-23-w-gore",
-    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/wykres-dnia-slowa-trumpa-umacniaja-jena-25-09-2026",
-    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/musk-rozbudowuje-colossus-2-nvidia-znow-dostarczy-sprzet",
-    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/microsoft-dokreca-monetyzacje-ai-copilot-ma-zarabiac-na-wykonanej-pracy",
-    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/komentarz-gieldowy-no-deal-trump-i-xi-tylko-odroczyli-konflikt",
-    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/wszystko-czego-nie-wiesz-o-rheinmetall-fundamenty",
-    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/wszystko-czego-nie-wiesz-o-rheinmetall-prognozy",
     "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/crypto-news-bitcoin-traci-sie-po-osiagnieciu-najwyzszych-poziomow-od-stycznia-co-dalej",
     "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/rheinmetall-stracil-50-co-przeoczyl-rynek-analiza",
     "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/akcje-firm-zbrojeniowych-po-korekcie-okazja-czy-pulapka",
@@ -499,6 +487,18 @@
     "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/podsumowanie-dnia-wall-street-rosnie-mimo-oczekiwania-jastrzebiego-fed-ai-i-ropa-w-centrum-uwagi",
     "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/spotkanie-live-wall-street-zegna-buffetta-a-odbicie-indeksow-znow-wisi-na-wlosku-blizej-rynkow-02-12-2026",
     "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/swiat-inwestycji-stracil-legende-warren-buffett-zmienil-inwestowanie-i-zainspirowal-pokolenia",
-    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/nasdaq-100-najnizej-od-2022-roku-ale"
+    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/nasdaq-100-najnizej-od-2022-roku-ale",
+    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/gta-vi-przekracza-najsmielsze-oczekiwania-take-two-podniesie-prognozy-sony-zgarnia-lwia-czesc-tortu",
+    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/odszedl-warren-buffett-najwiekszy-inwestor-wszech-czasow-czego-moze-nas-nauczyc-nawet-po-swoim-odejsciu",
+    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/nvidia-moze-stracic-chiny-na-lata-jej-klienci-zaczynaja-finansowac-konkurencje",
+    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/pilne-bez-podwyzki-na-koniec-roku-zloty-odrabia-straty-komentarz-po-decyzji-rpp",
+    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/komentarz-gieldowy-wnioski-po-11-godzinnym-przesluchaniu-szefa-nvidii-jensena-huanga",
+    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/poranna-odprawa-tapniecie-cen-bitcoina-dolar-nie-daje-za-wygrana-przed-jutrzejszym-nfp",
+    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/jensen-huang-ponownie-przed-kongresem",
+    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/live-konferencja-prasowa-rpp-1",
+    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/us-open-kryzys-zaufania-do-szyfrowania-zatapia-bitcoina-dane-z-usa-i-przesluchanie-huanga",
+    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/szanse-na-podwyzki-topnieja-zloty-slabnie-komentarz-po-posiedzeniu-rpp",
+    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/komentarz-gieldowy-rpp-nie-musi-gasic-pozaru-ktorego-moze-nie-byc",
+    "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/huang-przed-senatem-warren-zarzuca-mu-klamstwo-wobec-inwestorow"
   ]
 }
