@@ -43,12 +43,13 @@
     "https://www.bankier.pl/wiadomosc/ai-moze-zlamac-zabezpieczenia-bitcoina-rynek-kryptowalut-traci-miliardy-9239465.html",
     "https://www.bankier.pl/wiadomosc/czerwony-piatek-w-azji-i-nowy-dolek-bitcoina-wrocily-nerwy-wokol-ai-9239546.html",
     "https://www.bankier.pl/wiadomosc/krotki-zryw-zlota-i-rajd-creotech-quantum-kto-zyskuje-gdy-krypto-krwawi-9239570.html",
-    "https://www.bankier.pl/wiadomosc/nadchodzi-zaglada-bitcoina-ekspert-tlumaczy-co-kryje-sie-za-ostrzezeniem-nsa-9239590.html"
+    "https://www.bankier.pl/wiadomosc/nadchodzi-zaglada-bitcoina-ekspert-tlumaczy-co-kryje-sie-za-ostrzezeniem-nsa-9239590.html",
+    "https://www.bankier.pl/wiadomosc/krach-na-bitcoinie-kurs-najnizej-od-dwoch-lat-a-zagrozenie-rosnie-9239868.html"
   ],
   "price_alert": {
     "direction": "down",
-    "last_change_pct": -11.276159306498991,
-    "last_price": 44686,
-    "updated_at": "2026-12-05T10:08:49.764144Z"
+    "last_change_pct": -11.216219806267617,
+    "last_price": 43509,
+    "updated_at": "2026-12-05T19:03:02.784215Z"
   }
 }
