@@ -46,9 +46,9 @@
     "https://www.bankier.pl/wiadomosc/nadchodzi-zaglada-bitcoina-ekspert-tlumaczy-co-kryje-sie-za-ostrzezeniem-nsa-9239590.html"
   ],
   "price_alert": {
-    "direction": null,
-    "last_change_pct": -4.420782852373869,
-    "last_price": 49602,
-    "updated_at": "2026-12-04T18:41:13.720226Z"
+    "direction": "down",
+    "last_change_pct": -16.8910065342057,
+    "last_price": 44062,
+    "updated_at": "2026-12-05T01:31:14.892263Z"
   }
 }
