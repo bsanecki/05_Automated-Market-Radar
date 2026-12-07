@@ -47,9 +47,9 @@
     "https://www.bankier.pl/wiadomosc/krach-na-bitcoinie-kurs-najnizej-od-dwoch-lat-a-zagrozenie-rosnie-9239868.html"
   ],
   "price_alert": {
-    "direction": null,
-    "last_change_pct": 4.494934346610664,
-    "last_price": 46020,
-    "updated_at": "2026-12-06T18:30:14.156566Z"
+    "direction": "up",
+    "last_change_pct": 8.01583637737178,
+    "last_price": 46552,
+    "updated_at": "2026-12-07T00:54:51.836025Z"
   }
 }
