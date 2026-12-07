@@ -48,9 +48,9 @@
     "https://www.bankier.pl/wiadomosc/bitcoin-odbija-po-weekendowej-panice-kiyosaki-uciekl-z-rynku-kryptowalut-9239975.html"
   ],
   "price_alert": {
-    "direction": "up",
-    "last_change_pct": 10.253600891071871,
-    "last_price": 48483,
-    "updated_at": "2026-12-07T09:24:41.854665Z"
+    "direction": null,
+    "last_change_pct": 3.6628249215046886,
+    "last_price": 47963,
+    "updated_at": "2026-12-07T23:33:15.371464Z"
   }
 }
