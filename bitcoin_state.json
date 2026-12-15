@@ -47,12 +47,13 @@
     "https://www.bankier.pl/wiadomosc/krach-na-bitcoinie-kurs-najnizej-od-dwoch-lat-a-zagrozenie-rosnie-9239868.html",
     "https://www.bankier.pl/wiadomosc/bitcoin-odbija-po-weekendowej-panice-kiyosaki-uciekl-z-rynku-kryptowalut-9239975.html",
     "https://www.bankier.pl/wiadomosc/znana-gielda-kryptowalut-na-celowniku-brukseli-kucoin-z-zakazem-dzialalnosci-w-ue-9240615.html",
-    "https://www.bankier.pl/wiadomosc/zostalem-antywskaznikiem-kupilem-bitcoina-a-chwile-pozniej-kurs-runal-9240790.html"
+    "https://www.bankier.pl/wiadomosc/zostalem-antywskaznikiem-kupilem-bitcoina-a-chwile-pozniej-kurs-runal-9240790.html",
+    "https://www.bankier.pl/wiadomosc/bitcoin-kontra-ai-i-komputery-kwantowe-prof-piech-to-kwestia-wyscigu-z-czasem-9241576.html"
   ],
   "price_alert": {
-    "direction": null,
-    "last_change_pct": -2.665042442577352,
-    "last_price": 47116,
-    "updated_at": "2026-12-14T08:28:50.358960Z"
+    "direction": "down",
+    "last_change_pct": -6.706963737567269,
+    "last_price": 44309,
+    "updated_at": "2026-12-15T06:05:55.917191Z"
   }
 }
