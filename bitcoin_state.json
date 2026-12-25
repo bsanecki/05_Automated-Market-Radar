@@ -51,9 +51,9 @@
     "https://www.bankier.pl/wiadomosc/bitcoin-kontra-ai-i-komputery-kwantowe-prof-piech-to-kwestia-wyscigu-z-czasem-9241576.html"
   ],
   "price_alert": {
-    "direction": "up",
-    "last_change_pct": 5.1326651728846,
-    "last_price": 49559,
-    "updated_at": "2026-12-25T02:09:23.765845Z"
+    "direction": null,
+    "last_change_pct": 4.437749208638174,
+    "last_price": 50344,
+    "updated_at": "2026-12-25T09:51:54.953661Z"
   }
 }
