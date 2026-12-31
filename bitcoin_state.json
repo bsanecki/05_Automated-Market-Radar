@@ -53,9 +53,9 @@
     "https://www.bankier.pl/wiadomosc/12-najwazniejszych-wydarzen-w-swiecie-pieniadza-w-2026-roku_67c6dvni-9244722.html"
   ],
   "price_alert": {
-    "direction": "up",
-    "last_change_pct": 5.433971948174002,
-    "last_price": 51211,
-    "updated_at": "2026-12-31T07:39:44.724982Z"
+    "direction": null,
+    "last_change_pct": 2.07379778198696,
+    "last_price": 49879,
+    "updated_at": "2026-12-31T15:57:25.269252Z"
   }
 }
